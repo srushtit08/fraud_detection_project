@@ -1,0 +1,167 @@
+
+    /* ===== BODY ===== */
+    body {
+        font-family: "Segoe UI", "Inter", Arial;
+        padding: 35px;
+        background: linear-gradient(180deg, #eef2f7 0%, #e3e9f2 100%);
+    }
+
+    /* ===== TITLE ===== */
+    h1 {
+        color: #1f2d3d;
+        margin-bottom: 4px;
+        font-weight: 700;
+    }
+
+    p {
+        color: #6b7c93;
+        margin-bottom: 28px;
+        font-size: 15px;
+    }
+
+    /* ===== CARDS ===== */
+    .cards {
+        display: flex;
+        gap: 24px;
+        margin-bottom: 32px;
+    }
+
+    .card {
+        flex: 1;
+        padding: 26px;
+        border-radius: 16px;
+        color: white;
+        font-weight: 600;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+        transition: transform 0.18s ease-out, box-shadow 0.18s ease-out;
+    }
+
+    .card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 22px 45px rgba(0,0,0,0.20);
+    }
+
+    .card-total {
+        background: linear-gradient(135deg, #2c3e50, #34495e);
+    }
+
+    .card-suspicious {
+        background: linear-gradient(135deg, #e74c3c, #c0392b);
+    }
+
+    .card-genuine {
+        background: linear-gradient(135deg, #27ae60, #1e8449);
+    }
+
+    .card h2 {
+        margin: 0;
+        font-size: 34px;
+        color: white;
+    }
+
+    .card p {
+        margin-top: 8px;
+        color: rgba(255,255,255,0.9);
+    }
+
+    /* ===== CHART ===== */
+    .chart-container {
+        background: white;
+        padding: 18px;
+        border-radius: 16px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+        max-width: 900px;
+        height: 320px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    canvas {
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    /* ===== TABLE CONTAINER ===== */
+    .table-container {
+        background: rgba(255,255,255,0.95);
+        padding: 22px;
+        border-radius: 16px;
+        box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+        overflow-x: auto;
+    }
+
+    /* ===== TABLE ===== */
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    thead tr {
+        background: #243447;
+    }
+
+    thead th {
+        color: white;
+        padding: 12px 14px;
+        text-align: left;
+        white-space: nowrap;
+        border-right: 1px solid rgba(255,255,255,0.15);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+    }
+
+    thead th:last-child {
+        border-right: none;
+    }
+
+    td {
+        padding: 11px 14px;
+        border-bottom: 1px solid #e6eaf0;
+        white-space: nowrap;
+    }
+
+    /* Hover ONLY for body rows */
+    tbody tr:hover {
+        background: #f4f8fc;
+    }
+
+    /* Fraud reason text */
+    tr td:last-child {
+        font-weight: 500;
+        color: #c0392b;
+    }
+
+    /* ===== FIX Sr No (Pandas index column) ===== */
+
+    /* Normal rows */
+    tbody th.row_heading {
+        background-color: white !important;
+        border-bottom: 1px solid #e6eaf0;
+        padding: 11px 14px;
+        font-weight: 500;
+    }
+
+    /* Hover rows */
+    tbody tr:hover th.row_heading {
+        background-color: #f4f8fc !important;
+    }
+
+    /* Suspicious rows */
+    tbody tr[style*="#ffdddd"] th.row_heading {
+        background-color: #ffdddd !important;
+        color: #000 !important;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #bfc9d4;
+        border-radius: 10px;
+    }
+   

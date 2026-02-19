@@ -1,0 +1,351 @@
+2026-02-08 14:42:37,403 [INFO] Loaded 2512 rows x 16 cols from C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\data\transactions.csv
+2026-02-08 14:42:37,407 [INFO] Dropped 0 duplicate rows
+2026-02-08 14:42:37,425 [INFO] Data cleaning complete — 2512 rows remain
+2026-02-08 14:42:37,430 [INFO] Feature engineering complete — 23 total columns
+2026-02-08 14:42:37,432 [INFO] Marked 415 / 2512 transactions as known-safe (16.5%)
+2026-02-08 14:42:37,548 [INFO] Loaded 2512 rows for anomaly detection
+2026-02-08 14:42:37,892 [INFO] Isolation Forest trained (n_estimators=200, contamination=0.03)
+2026-02-08 14:42:38,043 [INFO] LOF comparison: 76 outliers detected
+2026-02-08 14:42:39,429 [INFO] Suspicious transactions to explain: 76
+2026-02-08 14:42:39,430 [INFO] No API key — using rule-based explainer
+2026-02-08 14:44:37,974 [INFO] Loaded 2512 rows x 16 cols from C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\data\transactions.csv
+2026-02-08 14:44:37,980 [INFO] Dropped 0 duplicate rows
+2026-02-08 14:44:37,999 [INFO] Data cleaning complete — 2512 rows remain
+2026-02-08 14:44:38,006 [INFO] Feature engineering complete — 23 total columns
+2026-02-08 14:44:38,008 [INFO] Marked 415 / 2512 transactions as known-safe (16.5%)
+2026-02-08 14:44:38,038 [INFO] Saved clean dataset -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\clean_transactions.csv
+2026-02-08 14:44:38,081 [INFO] Loaded 2512 rows for anomaly detection
+2026-02-08 14:44:38,456 [INFO] Isolation Forest trained (n_estimators=200, contamination=0.03)
+2026-02-08 14:44:38,615 [INFO] LOF comparison: 76 outliers detected
+2026-02-08 14:44:38,689 [INFO] Model artefacts saved -> models/
+2026-02-08 14:44:38,938 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\anomaly_score_distribution.png
+2026-02-08 14:44:39,097 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\pca_scatter.png
+2026-02-08 14:44:39,554 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\feature_boxplots.png
+2026-02-08 14:44:39,811 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\correlation_heatmap.png
+2026-02-08 14:44:39,909 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\channel_fraud_bar.png
+2026-02-08 14:44:39,932 [INFO] Flagged dataset saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions.csv
+2026-02-08 14:44:39,977 [INFO] Suspicious transactions to explain: 76
+2026-02-08 14:44:39,977 [INFO] No API key — using rule-based explainer
+2026-02-08 14:44:40,010 [INFO] Explanations saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions_with_explanations.csv
+2026-02-08 14:44:41,391 [INFO] Excel report saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\reports\fraud_report_20260208_144440.xlsx
+2026-02-08 14:44:41,400 [INFO] Alert file saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\reports\latest_alerts.txt
+2026-02-08 14:48:35,767 [INFO] Loaded 2512 rows x 16 cols from C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\data\transactions.csv
+2026-02-08 14:48:35,771 [INFO] Dropped 0 duplicate rows
+2026-02-08 14:48:35,788 [INFO] Data cleaning complete — 2512 rows remain
+2026-02-08 14:48:35,795 [INFO] Feature engineering complete — 23 total columns
+2026-02-08 14:48:35,797 [INFO] Marked 415 / 2512 transactions as known-safe (16.5%)
+2026-02-08 14:48:35,827 [INFO] Saved clean dataset -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\clean_transactions.csv
+2026-02-08 14:48:35,871 [INFO] Loaded 2512 rows for anomaly detection
+2026-02-08 14:48:36,208 [INFO] Isolation Forest trained (n_estimators=200, contamination=0.03)
+2026-02-08 14:48:36,354 [INFO] LOF comparison: 76 outliers detected
+2026-02-08 14:48:36,409 [INFO] Model artefacts saved -> models/
+2026-02-08 14:48:36,585 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\anomaly_score_distribution.png
+2026-02-08 14:48:36,725 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\pca_scatter.png
+2026-02-08 14:48:37,173 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\feature_boxplots.png
+2026-02-08 14:48:37,407 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\correlation_heatmap.png
+2026-02-08 14:48:37,496 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\channel_fraud_bar.png
+2026-02-08 14:48:37,519 [INFO] Flagged dataset saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions.csv
+2026-02-08 14:48:37,554 [INFO] Suspicious transactions to explain: 76
+2026-02-08 14:48:37,554 [INFO] Using Google Gemini for explanations
+2026-02-08 14:48:39,868 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:48:51,183 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:48:51,487 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:49:04,161 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:49:04,464 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:49:14,810 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:49:15,116 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:49:29,707 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:49:30,009 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:49:42,185 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:49:42,492 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:49:57,296 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:49:57,599 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:10,839 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:50:11,142 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:24,739 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:50:25,045 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:38,761 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:50:39,067 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:55,955 [INFO] Loaded 2512 rows x 16 cols from C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\data\transactions.csv
+2026-02-08 14:50:55,958 [INFO] Dropped 0 duplicate rows
+2026-02-08 14:50:55,974 [INFO] Data cleaning complete — 2512 rows remain
+2026-02-08 14:50:55,978 [INFO] Feature engineering complete — 23 total columns
+2026-02-08 14:50:55,981 [INFO] Marked 415 / 2512 transactions as known-safe (16.5%)
+2026-02-08 14:50:56,013 [INFO] Saved clean dataset -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\clean_transactions.csv
+2026-02-08 14:50:56,052 [INFO] Loaded 2512 rows for anomaly detection
+2026-02-08 14:50:56,396 [INFO] Isolation Forest trained (n_estimators=200, contamination=0.03)
+2026-02-08 14:50:56,542 [INFO] LOF comparison: 76 outliers detected
+2026-02-08 14:50:56,602 [INFO] Model artefacts saved -> models/
+2026-02-08 14:50:56,795 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\anomaly_score_distribution.png
+2026-02-08 14:50:56,940 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\pca_scatter.png
+2026-02-08 14:50:57,423 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\feature_boxplots.png
+2026-02-08 14:50:57,671 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\correlation_heatmap.png
+2026-02-08 14:50:57,796 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\channel_fraud_bar.png
+2026-02-08 14:50:57,820 [INFO] Flagged dataset saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions.csv
+2026-02-08 14:50:57,862 [INFO] Suspicious transactions to explain: 76
+2026-02-08 14:50:57,863 [INFO] Using Google Gemini for explanations
+2026-02-08 14:50:59,210 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:59,405 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:50:59,407 [ERROR] Gemini call failed for row 0: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:50:59,709 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:50:59,829 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:50:59,830 [ERROR] Gemini call failed for row 1: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:00,132 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:00,255 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:00,260 [ERROR] Gemini call failed for row 2: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:00,561 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:00,676 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:00,680 [ERROR] Gemini call failed for row 3: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:00,981 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:01,093 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:01,095 [ERROR] Gemini call failed for row 4: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:01,396 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:01,521 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:01,526 [ERROR] Gemini call failed for row 5: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:01,827 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:01,953 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:01,958 [ERROR] Gemini call failed for row 6: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:02,260 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:02,377 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:02,383 [ERROR] Gemini call failed for row 7: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:02,685 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:02,805 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:02,808 [ERROR] Gemini call failed for row 8: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:03,110 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:03,225 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:03,230 [ERROR] Gemini call failed for row 9: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:03,532 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:03,656 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:03,661 [ERROR] Gemini call failed for row 10: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:03,963 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:04,089 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:04,095 [ERROR] Gemini call failed for row 11: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:04,396 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:04,514 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:04,520 [ERROR] Gemini call failed for row 12: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:04,822 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:04,945 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:04,950 [ERROR] Gemini call failed for row 13: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:05,251 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:05,366 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:05,370 [ERROR] Gemini call failed for row 14: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:05,680 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:05,800 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:05,804 [ERROR] Gemini call failed for row 15: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:06,105 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:06,229 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:06,234 [ERROR] Gemini call failed for row 16: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:06,536 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:06,646 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:06,650 [ERROR] Gemini call failed for row 17: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:06,952 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:07,073 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:07,078 [ERROR] Gemini call failed for row 18: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:07,380 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:07,494 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:07,498 [ERROR] Gemini call failed for row 19: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:07,799 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:07,930 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:07,933 [ERROR] Gemini call failed for row 20: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:08,234 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:08,361 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:08,366 [ERROR] Gemini call failed for row 21: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:08,667 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:08,784 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:08,788 [ERROR] Gemini call failed for row 22: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:09,089 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:09,205 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:09,210 [ERROR] Gemini call failed for row 23: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:09,512 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:09,639 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:09,644 [ERROR] Gemini call failed for row 24: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:09,945 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:10,064 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:10,066 [ERROR] Gemini call failed for row 25: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:10,367 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:10,488 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:10,490 [ERROR] Gemini call failed for row 26: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:10,792 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:10,910 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:10,912 [ERROR] Gemini call failed for row 27: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:11,213 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:11,324 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:11,328 [ERROR] Gemini call failed for row 28: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:11,630 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:11,751 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:11,752 [ERROR] Gemini call failed for row 29: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:12,053 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:12,177 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:12,178 [ERROR] Gemini call failed for row 30: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:12,480 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:12,595 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:12,598 [ERROR] Gemini call failed for row 31: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:12,899 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:13,019 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:13,027 [ERROR] Gemini call failed for row 32: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:13,329 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:13,457 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:13,458 [ERROR] Gemini call failed for row 33: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:13,759 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:13,881 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:13,882 [ERROR] Gemini call failed for row 34: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:14,183 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:14,300 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:14,304 [ERROR] Gemini call failed for row 35: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:14,606 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:14,716 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:14,718 [ERROR] Gemini call failed for row 36: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:15,020 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:15,136 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:15,142 [ERROR] Gemini call failed for row 37: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:15,443 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:15,568 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:15,570 [ERROR] Gemini call failed for row 38: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:15,871 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:15,991 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:15,993 [ERROR] Gemini call failed for row 39: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:16,295 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:16,414 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:16,415 [ERROR] Gemini call failed for row 40: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:16,717 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:16,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:16,837 [ERROR] Gemini call failed for row 41: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:17,139 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:17,257 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:17,259 [ERROR] Gemini call failed for row 42: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:17,561 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:17,672 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:17,678 [ERROR] Gemini call failed for row 43: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:17,979 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:18,096 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:18,129 [ERROR] Gemini call failed for row 44: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:18,430 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:18,553 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:18,558 [ERROR] Gemini call failed for row 45: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:18,859 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:18,980 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:18,984 [ERROR] Gemini call failed for row 46: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:19,285 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:19,406 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:19,410 [ERROR] Gemini call failed for row 47: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:19,712 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:19,834 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:19,837 [ERROR] Gemini call failed for row 48: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:20,138 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:20,253 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-02-08 14:51:20,258 [ERROR] Gemini call failed for row 49: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} — using fallback
+2026-02-08 14:51:20,622 [INFO] Explanations saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions_with_explanations.csv
+2026-02-08 14:51:24,934 [INFO] Excel report saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\reports\fraud_report_20260208_145120.xlsx
+2026-02-08 14:51:24,964 [INFO] Alert file saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\reports\latest_alerts.txt
+2026-02-08 14:51:49,681 [INFO] Loaded 2512 rows x 16 cols from C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\data\transactions.csv
+2026-02-08 14:51:49,686 [INFO] Dropped 0 duplicate rows
+2026-02-08 14:51:49,704 [INFO] Data cleaning complete — 2512 rows remain
+2026-02-08 14:51:49,713 [INFO] Feature engineering complete — 23 total columns
+2026-02-08 14:51:49,714 [INFO] Marked 415 / 2512 transactions as known-safe (16.5%)
+2026-02-08 14:51:49,745 [INFO] Saved clean dataset -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\clean_transactions.csv
+2026-02-08 14:51:49,789 [INFO] Loaded 2512 rows for anomaly detection
+2026-02-08 14:51:50,144 [INFO] Isolation Forest trained (n_estimators=200, contamination=0.03)
+2026-02-08 14:51:50,295 [INFO] LOF comparison: 76 outliers detected
+2026-02-08 14:51:50,347 [INFO] Model artefacts saved -> models/
+2026-02-08 14:51:50,521 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\anomaly_score_distribution.png
+2026-02-08 14:51:50,657 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\pca_scatter.png
+2026-02-08 14:51:51,124 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\feature_boxplots.png
+2026-02-08 14:51:51,365 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\correlation_heatmap.png
+2026-02-08 14:51:51,453 [INFO] Saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\charts\channel_fraud_bar.png
+2026-02-08 14:51:51,477 [INFO] Flagged dataset saved -> C:\Users\KAUSHAL\Desktop\New folder\fraud_detection_project\src\..\outputs\flagged_transactions.csv
+2026-02-08 14:51:51,516 [INFO] Suspicious transactions to explain: 76
+2026-02-08 14:51:51,517 [INFO] Using Google Gemini for explanations
+2026-02-08 14:51:52,836 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:51:58,732 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:51:59,045 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:02,387 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:02,689 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:06,982 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:07,289 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:12,112 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:12,419 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:16,913 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:17,216 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:23,110 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:23,417 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:27,313 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:27,619 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:35,245 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:35,550 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:53,123 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:53,436 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:52:56,803 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:52:57,110 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:04,274 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:04,584 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:14,308 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:14,615 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:19,628 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:19,934 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:23,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:24,129 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:29,271 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:29,574 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:34,605 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:34,912 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:41,699 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:42,005 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:45,847 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:46,154 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:50,873 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:51,180 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:53:57,349 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:53:57,655 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:04,813 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:05,116 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:10,924 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:11,231 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:16,842 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:17,147 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:23,456 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:23,763 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:27,714 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:28,028 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:31,988 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:32,295 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:35,505 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-02-08 14:54:35,506 [ERROR] Gemini call failed for row 26: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} — using fallback
+2026-02-08 14:54:35,807 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:39,330 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:39,632 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:43,282 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:43,588 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:46,788 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-02-08 14:54:46,793 [ERROR] Gemini call failed for row 29: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} — using fallback
+2026-02-08 14:54:47,094 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:54:52,247 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:54:52,553 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:05,771 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:06,073 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:12,801 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:13,108 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:16,596 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:16,902 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:25,089 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-02-08 14:55:25,093 [ERROR] Gemini call failed for row 34: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} — using fallback
+2026-02-08 14:55:25,395 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:30,814 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:31,117 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:37,658 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:37,962 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:42,972 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:43,280 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:55:48,071 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:55:48,378 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:02,576 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:02,883 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:06,818 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:07,120 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:13,497 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:13,800 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:17,787 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:18,091 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:25,152 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:25,464 [INFO] AFC is enabled with max remote calls: 10.
+2026-02-08 14:56:30,003 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-08 14:56:30,310 [INFO] AFC is enabled with max remote calls: 10.

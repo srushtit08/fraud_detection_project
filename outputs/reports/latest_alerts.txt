@@ -1,0 +1,46 @@
+FRAUD DETECTION ALERT -- 2026-02-08T14:51:24.958507
+==================================================
+Total suspicious: 76
+High-value (>$500): 25
+Multi-login risk (>=3): 65
+
+TX000027 | $246.93 | ATM | Miami | Logins: 5
+  -> Multiple login attempts (5). Elevated login attempt count detected.
+TX000148 | $514.95 | Online | New York | Logins: 5
+  -> Multiple login attempts (5). Transaction amount exceeds 50% of account balance. Low account balance ($421.93). Elevated login attempt count detected.
+TX000232 | $705.60 | Branch | Phoenix | Logins: 3
+  -> Multiple login attempts (3). Elevated login attempt count detected.
+TX000275 | $1176.28 | ATM | Kansas City | Logins: 5
+  -> Unusually high transaction amount ($1176.28). Multiple login attempts (5). Transaction amount exceeds 50% of account balance. Low account balance ($32
+TX000376 | $1392.54 | Branch | El Paso | Logins: 1
+  -> Unusually high transaction amount ($1392.54). Abnormally long transaction duration (294s).
+TX000395 | $6.30 | Branch | Columbus | Logins: 5
+  -> Multiple login attempts (5). Abnormally long transaction duration (283s). Elevated login attempt count detected.
+TX000401 | $194.85 | Online | Jacksonville | Logins: 4
+  -> Multiple login attempts (4). Transaction amount exceeds 50% of account balance. Low account balance ($319.84). Elevated login attempt count detected.
+TX000455 | $611.11 | ATM | Detroit | Logins: 4
+  -> Multiple login attempts (4). Transaction amount exceeds 50% of account balance. Abnormally long transaction duration (282s). Elevated login attempt co
+TX000464 | $302.16 | Online | Kansas City | Logins: 5
+  -> Multiple login attempts (5). Elevated login attempt count detected.
+TX000467 | $445.41 | ATM | Fresno | Logins: 3
+  -> Multiple login attempts (3). Elevated login attempt count detected.
+TX000492 | $505.19 | ATM | Kansas City | Logins: 5
+  -> Multiple login attempts (5). Elevated login attempt count detected.
+TX000509 | $127.00 | Branch | Nashville | Logins: 5
+  -> Multiple login attempts (5). Low account balance ($431.16). Elevated login attempt count detected.
+TX000548 | $97.09 | ATM | Fort Worth | Logins: 4
+  -> Multiple login attempts (4). Elevated login attempt count detected.
+TX000552 | $106.16 | ATM | Phoenix | Logins: 4
+  -> Multiple login attempts (4). Abnormally long transaction duration (277s). Elevated login attempt count detected.
+TX000594 | $139.57 | ATM | Fort Worth | Logins: 3
+  -> Multiple login attempts (3). Transaction amount exceeds 50% of account balance. Abnormally long transaction duration (263s). Low account balance ($271
+TX000595 | $312.47 | ATM | Milwaukee | Logins: 4
+  -> Multiple login attempts (4). Elevated login attempt count detected.
+TX000615 | $1342.25 | Branch | Fort Worth | Logins: 1
+  -> Unusually high transaction amount ($1342.25). Transaction amount exceeds 50% of account balance.
+TX000666 | $152.18 | Online | Los Angeles | Logins: 4
+  -> Multiple login attempts (4). Elevated login attempt count detected.
+TX000686 | $119.30 | Branch | Mesa | Logins: 5
+  -> Multiple login attempts (5). Low account balance ($319.04). Elevated login attempt count detected.
+TX000692 | $25.94 | Online | San Jose | Logins: 5
+  -> Multiple login attempts (5). Elevated login attempt count detected.
