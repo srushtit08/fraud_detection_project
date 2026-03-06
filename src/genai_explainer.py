@@ -76,7 +76,7 @@ def generate_explanations_gemini(suspicious_df: pd.DataFrame,
     from google import genai
 
     api_key = os.getenv(
-        "GOOGLE_API_KEY", "AIzaSyDUDYM4RilW1GM2ie5DFBOYd_a8I6Jtswg")
+        "GOOGLE_API_KEY", "AIzaSyDu5OMwjatQLczmIS1Qns-VfYCto1QVW5U")
 
     client = genai.Client(api_key=api_key)
     model = "gemini-2.5-pro"

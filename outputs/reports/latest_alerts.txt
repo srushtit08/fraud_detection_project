@@ -1,8 +1,8 @@
-FRAUD DETECTION ALERT -- 2026-02-08T14:51:24.958507
+FRAUD DETECTION ALERT -- 2026-03-06T21:36:20.789061
 ==================================================
-Total suspicious: 76
-High-value (>$500): 25
-Multi-login risk (>=3): 65
+Total suspicious   : 76
+High-value (>$500) : 25
+Multi-login (>=3)  : 65
 
 TX000027 | $246.93 | ATM | Miami | Logins: 5
   -> Multiple login attempts (5). Elevated login attempt count detected.
